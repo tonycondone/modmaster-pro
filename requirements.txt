@@ -63,7 +63,7 @@ starlette==0.27.0
 python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
 python-multipart==0.0.6
-cryptography==41.0.8
+cryptography==50.0.0
 
 # Background Tasks and Queues
 celery==5.3.4
